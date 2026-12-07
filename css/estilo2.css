@@ -1,0 +1,109 @@
+:root {
+  --bg-color: #143d97;
+  --text-color: #2d3036;
+  --accent-color: #3182CE;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: justify;
+}
+
+header, section, footer {
+  width: 100%;
+  max-width: 650px;
+  background-color: #d5d9d9;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem 0;
+  color: var(--text-color);
+}
+
+header h3 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #3b4049;
+  margin: 0 0 1.5rem 0;
+}
+
+#navegacion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 1rem 0;
+}
+
+#navegacion a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+#navegacion a:hover {
+  color: var(--accent-color);
+}
+
+#inicio img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section p {
+  font-size: 1.05rem;
+  color: #6b7a93;
+  max-width: 500px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+section a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+section a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  padding: 1.2rem;
+  margin-bottom: 0;
+}
+
+footer i {
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+hr {
+  display: none;
+}
